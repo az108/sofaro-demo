@@ -1,0 +1,45 @@
+#EXTM3U url-tvg="https://az108.github.io/sofaro-demo/epg.xml"
+#EXTINF:-1 tvg-id="hasenfunk.demo" tvg-chno="1" group-title="Unterhaltung",Hasenfunk
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="stahlstadt.demo" tvg-chno="2" group-title="Unterhaltung",Stahlstadt TV
+https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
+#EXTINF:-1 tvg-id="funkenflug.demo" tvg-chno="3" group-title="Unterhaltung",Funkenflug
+https://test-streams.mux.dev/tos_ismc/main.m3u8
+#EXTINF:-1 group-title="Filme",Stahl über Amsterdam
+https://archive.org/download/Tears-of-Steel/tears_of_steel_720p.mp4
+#EXTINF:-1 group-title="Filme",Projekt Morgenrot
+https://download.blender.org/demo/movies/ToS/tears_of_steel_720p.mov
+#EXTINF:-1 group-title="Filme",Die Maschine im Nebel
+https://download.blender.org/ED/elephantsdream-720-h264-st-aac.mov
+#EXTINF:-1 group-title="Animation",Der Hase und die drei Störenfriede
+https://archive.org/download/BigBuckBunny_124/Content/big_buck_bunny_720p_surround.mp4
+#EXTINF:-1 group-title="Animation",Das Lied der Drachenhüterin
+https://archive.org/download/Sintel/sintel-2048-surround_512kb.mp4
+#EXTINF:-1 group-title="Animation",Traumfabrik
+https://download.blender.org/ED/elephantsdream-1024-h264-st-aac.mov
+#EXTINF:-1 group-title="Kurzfilme",Drachenzeit
+https://download.blender.org/durian/trailer/sintel_trailer-720p.mp4
+#EXTINF:-1 group-title="Kurzfilme",Frühling im Wald
+https://download.blender.org/peach/trailer/trailer_720p.mov
+#EXTINF:-1 group-title="Serien",Sternenweg S01E01 Aufbruch
+https://download.blender.org/ED/elephantsdream-480-h264-st-aac.mov
+#EXTINF:-1 group-title="Serien",Sternenweg S01E02 Der Riss
+https://download.blender.org/demo/movies/ToS/tears_of_steel_720p.mov
+#EXTINF:-1 group-title="Serien",Sternenweg S01E03 Funkstille
+https://archive.org/download/Sintel/sintel-2048-surround_512kb.mp4
+#EXTINF:-1 group-title="Serien",Sternenweg S02E01 Rückkehr
+https://archive.org/download/Tears-of-Steel/tears_of_steel_720p.mp4
+#EXTINF:-1 group-title="Serien",Sternenweg S02E02 Neues Land
+https://download.blender.org/ED/elephantsdream-720-h264-st-aac.mov
+#EXTINF:-1 group-title="Serien",Die Wolkenstadt S01E01 Ankunft
+https://download.blender.org/ED/elephantsdream-1024-h264-st-aac.mov
+#EXTINF:-1 group-title="Serien",Die Wolkenstadt S01E02 Der Turm
+https://archive.org/download/Sintel/sintel-2048-surround_512kb.mp4
+#EXTINF:-1 group-title="Serien",Die Wolkenstadt S01E03 Sturm
+https://archive.org/download/Tears-of-Steel/tears_of_steel_720p.mp4
+#EXTINF:-1 group-title="Kinderserien",Waldgeschichten S01E01 Der erste Schnee
+https://archive.org/download/BigBuckBunny_124/Content/big_buck_bunny_720p_surround.mp4
+#EXTINF:-1 group-title="Kinderserien",Waldgeschichten S01E02 Die Brücke
+https://download.blender.org/peach/trailer/trailer_720p.mov
+#EXTINF:-1 group-title="Kinderserien",Waldgeschichten S01E03 Sommerfest
+https://download.blender.org/durian/trailer/sintel_trailer-720p.mp4
