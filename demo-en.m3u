@@ -1,0 +1,51 @@
+#EXTM3U url-tvg="https://az108.github.io/sofaro-demo/epg-en.xml"
+#EXTINF:-1 tvg-id="hasenfunk.demo" tvg-chno="1" group-title="Entertainment",Bunny FM
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="stahlstadt.demo" tvg-chno="2" group-title="Entertainment",Steeltown TV
+https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
+#EXTINF:-1 tvg-id="funkenflug.demo" tvg-chno="3" group-title="Entertainment",Sparkflight
+https://test-streams.mux.dev/tos_ismc/main.m3u8
+#EXTINF:-1 tvg-id="drachenwacht.demo" tvg-chno="4" group-title="Adventure",Dragon Watch
+https://storage.googleapis.com/shaka-demo-assets/sintel/dash.mpd
+#EXTINF:-1 tvg-id="wolkenwelle.demo" tvg-chno="5" group-title="Adventure",Cloud Wave
+https://dash.akamaized.net/akamai/bbb_30fps/bbb_30fps.mpd
+#EXTINF:-1 tvg-id="zeitreise.demo" tvg-chno="6" group-title="Adventure",Time Travel
+https://storage.googleapis.com/shaka-demo-assets/tos-ttml/dash.mpd
+#EXTINF:-1 group-title="Movies",Steel over Amsterdam
+https://archive.org/download/Tears-of-Steel/tears_of_steel_720p.mp4
+#EXTINF:-1 group-title="Movies",Project Dawn
+https://download.blender.org/demo/movies/ToS/tears_of_steel_720p.mov
+#EXTINF:-1 group-title="Movies",The Machine in the Mist
+https://download.blender.org/ED/elephantsdream-720-h264-st-aac.mov
+#EXTINF:-1 group-title="Animation",The Bunny and the Three Troublemakers
+https://archive.org/download/BigBuckBunny_124/Content/big_buck_bunny_720p_surround.mp4
+#EXTINF:-1 group-title="Animation",The Dragon Keeper's Song
+https://archive.org/download/Sintel/sintel-2048-surround_512kb.mp4
+#EXTINF:-1 group-title="Animation",Dream Factory
+https://download.blender.org/ED/elephantsdream-1024-h264-st-aac.mov
+#EXTINF:-1 group-title="Short Films",Dragon Time
+https://download.blender.org/durian/trailer/sintel_trailer-720p.mp4
+#EXTINF:-1 group-title="Short Films",Spring in the Woods
+https://download.blender.org/peach/trailer/trailer_720p.mov
+#EXTINF:-1 group-title="Series",Starpath S01E01 Departure
+https://download.blender.org/ED/elephantsdream-480-h264-st-aac.mov
+#EXTINF:-1 group-title="Series",Starpath S01E02 The Rift
+https://download.blender.org/demo/movies/ToS/tears_of_steel_720p.mov
+#EXTINF:-1 group-title="Series",Starpath S01E03 Radio Silence
+https://archive.org/download/Sintel/sintel-2048-surround_512kb.mp4
+#EXTINF:-1 group-title="Series",Starpath S02E01 Return
+https://archive.org/download/Tears-of-Steel/tears_of_steel_720p.mp4
+#EXTINF:-1 group-title="Series",Starpath S02E02 New Land
+https://download.blender.org/ED/elephantsdream-720-h264-st-aac.mov
+#EXTINF:-1 group-title="Series",Cloud City S01E01 Arrival
+https://download.blender.org/ED/elephantsdream-1024-h264-st-aac.mov
+#EXTINF:-1 group-title="Series",Cloud City S01E02 The Tower
+https://archive.org/download/Sintel/sintel-2048-surround_512kb.mp4
+#EXTINF:-1 group-title="Series",Cloud City S01E03 Storm
+https://archive.org/download/Tears-of-Steel/tears_of_steel_720p.mp4
+#EXTINF:-1 group-title="Kids Series",Forest Tales S01E01 The First Snow
+https://archive.org/download/BigBuckBunny_124/Content/big_buck_bunny_720p_surround.mp4
+#EXTINF:-1 group-title="Kids Series",Forest Tales S01E02 The Bridge
+https://download.blender.org/peach/trailer/trailer_720p.mov
+#EXTINF:-1 group-title="Kids Series",Forest Tales S01E03 Summer Party
+https://download.blender.org/durian/trailer/sintel_trailer-720p.mp4
